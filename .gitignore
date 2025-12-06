@@ -1,0 +1,7 @@
+venv/
+DEMO_SCRIPT.md
+PROJECT_REPORT.md
+data/processed/*.txt
+data/processed/*.csv
+data/results/*.txt
+data/raw/*.csv
